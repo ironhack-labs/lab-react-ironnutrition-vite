@@ -31,6 +31,16 @@ body {
   min-height: 100vh;
 }
 
+body input {
+  padding: 5px;
+  border-radius: 5px;
+  border: #646cff 1px solid;
+}
+
+body input:focus {
+  outline: #535bf2 1px solid;
+}
+
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
@@ -55,6 +65,58 @@ button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
+.form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.form input {
+  margin-left: 10px;
+}
+
+.searchList {
+  margin: 20px;
+}
+
+.foodList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.foodCard {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+}
+
+.title {
+  background-color: #646cff4f;
+  border-radius: 20px 20px 0 0;
+}
+
+.foodDetails {
+  display: flex;
+  padding: 10px;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.foodPic img {
+  width: 200px;
+  border-radius: 20px;
+}
+
+.foodText {
+  text-align: start;
+}
+
 @media (prefers-color-scheme: light) {
   :root {
     color: #213547;
@@ -65,5 +127,11 @@ button:focus-visible {
   }
   button {
     background-color: #f9f9f9;
+  }
+  .foodCard {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #213547;
+    border-radius: 20px;
   }
 }
