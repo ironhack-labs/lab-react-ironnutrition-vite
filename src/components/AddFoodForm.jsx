@@ -30,9 +30,9 @@ function AddFoodForm ({onAddFood}) {
         <label>Image</label>
         <input name="image" type="text" value={image} onChange={(event) => setImage(event.target.value)}/>
         <label>Calories</label>
-        <input name="calories" type="number" value={calories} onChange={(event) => setCalories(event.target.value)}/>
+        <input name="calories" type="number" value={calories} onChange={(event) => setCalories(+event.target.value)}/>
         <label>Servings</label>
-        <input name="servings" type="number" value={servings} onChange={(event) => setServings(event.target.value)}/>
+        <input name="servings" type="number" value={servings} onChange={(event) => setServings(+event.target.value)}/>
         <button onClick={addNewFood}> Create </button>
     </div>
 }

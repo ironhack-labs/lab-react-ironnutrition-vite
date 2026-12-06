@@ -10,7 +10,7 @@ function SearchBar ({onSearch}) {
     }
 
     return <div className="searchBar">
-    <label> Buscar </label>
+    <label> Search </label>
     <input type="text" value={search} onChange={handleSearch} />
     </div>
 }
