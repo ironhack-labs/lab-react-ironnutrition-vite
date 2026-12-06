@@ -40,3 +40,21 @@
 .read-the-docs {
   color: #888;
 }
+
+img {
+  height: 100px;
+}
+
+.App {
+  display: flex;
+  flex-direction: row;
+}
+
+.food {
+  width: 600px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}

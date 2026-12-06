@@ -1,10 +1,14 @@
 import "./App.css";
+import FoodList from "./components/food-list";
 
 function App() {
-  return (
+
+  return ( <>
+    <h1>LAB | React IronNutrition</h1>
     <div className="App">
-      <h1>LAB | React IronNutrition</h1>
+      <FoodList />
     </div>
+  </>
   );
 }
 
